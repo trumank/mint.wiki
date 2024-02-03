@@ -1,4 +1,4 @@
 # Basic Usage
 
 - [Initial Setup](./Initial-Setup)
-- [Basic Usage](./Initial-Setup)
+- [Basic Usage](./Basic-Usage)
