@@ -14,7 +14,7 @@ Mint allows the users to organize a list of mods into *profiles*. Each profile i
 
 # The User Interface
 
-![GUI](https://github.com/trumank/mint/assets/39484203/214a6f1d-9b38-4725-9136-2fabf90653fe)
+![GUI](https://github.com/trumank/mint/assets/39484203/7ccf0c06-ce46-4cf0-aa80-f7a523549f0b)
 
 
 
