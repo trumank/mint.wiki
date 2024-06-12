@@ -1,5 +1,3 @@
-# Common Errors and Troubleshooting
-
 ## Mod Compatibility Issues
 
 Some mods may work under official mod integration but not in mint. This can be because:
@@ -9,6 +7,9 @@ Some mods may work under official mod integration but not in mint. This can be b
     - May require the mod to be updated to remove extra files.
 - The mod interacts with `AssetRegister.bin`. The official mod integration partially handles
   `AssetRegister.bin` merging, but Mint currently does not implement it.
+
+Mint also does not and cannot check mod compatibility with game updates. Mods that worked
+fine in previous versions of the game can crash in newer game versions.
 
 ## Failure While Updating Cache (403, 404)
 
