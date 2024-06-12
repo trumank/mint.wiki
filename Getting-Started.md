@@ -1,5 +1,3 @@
-# Getting Started
-
 To get started, you will need to download the latest Mint release, and configure settings like
 mod.io authorization details and path to the game.
 
@@ -21,9 +19,9 @@ information to Mint.
 ### Providing the Path to your Deep Rock Galactic Installation
 
 - Click on the cogwheel located at the bottom of the GUI to open the settings window.
-
-    ![Cogwheel button](img/cogwheel-button.png)
-    ![Settings window](img/settings-window.png)
+    
+    ![Cogwheel button](https://github.com/trumank/mint/assets/39484203/5a8ff7f7-ff08-4067-9ef3-de6097913697)
+    ![Settings window](https://github.com/trumank/mint/assets/39484203/b20a9bd0-cfc6-4106-a1f8-caa22757d213)
 
 - You will need to provide the path to your *Deep Rock Galactic* installation. Specifically, you
   need to provide the path to `FSD-WindowsNoEditor.pak` within the *Deep Rock Galactic*
@@ -38,7 +36,7 @@ If you would like to use mods from mod.io, then you will need an *OAuth token* f
 generate a mod.io OAuth token at <https://mod.io/me/access>. You will need to accept the mod.io API
 terms and conditions.
 
-![Generating a mod.io OAuth token](img/modio-oauth-token.png)
+![Generating a mod.io OAuth token](https://github.com/trumank/mint/assets/39484203/b9379e00-119c-4c58-9f3f-5aa434defacb)
 
 - You will need to add a new *client* under OAuth Access. You can call it e.g. "Mint".
 - For that client, create a new token with read-only scope. You can call it e.g. "modio-access".
@@ -62,7 +60,7 @@ You can add mod.io and network mods by copying and pasting the mod.io or network
 into the input field and pressing enter. You can also add a local mod this way by providing the
 absolute path to the local mod (e.g. `C:\Downloads\RandomMod.pak`).
 
-![Mod input field](img/input-field.png)
+![input-field](https://github.com/trumank/mint/assets/39484203/a235217e-56e8-4566-865d-7659f90bacbc)
 
 For local mods, you can also add them to the current profile by dragging-and-dropping the file from
 File Explorer on to the Mint window.
@@ -73,8 +71,8 @@ You can make the migration from the official mod integration by:
 
 - Subscribing to the *A Better Modding Menu* mod: <https://mod.io/g/drg/m/a-better-modding-menu>.
 - Clicking the "Copy Mod URLs" button in game.
-
-    ![Copy mod URLs](img/copy-mod-urls.png)
+    
+    ![Copy mod URLs](https://github.com/trumank/mint/assets/39484203/2cb9ddbe-fca3-4948-ad1f-568a4b314adc)
 
 This will copy a list of mod.io URLs, and you can paste them into the input field inside Mint and
 then press enter.
