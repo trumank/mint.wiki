@@ -1,18 +1,17 @@
 ## Why does mod XXX not work?
 
 See Mod Compatibility Issues under [Common Errors and Troubleshooting][common-errors].
+Reasons can include:
 
-## What are Mod Lints?
+- Lack of Asset Registry support (unimplemented in mint).
+- Outdated mod
+- Mod not updated for newer game versions
+- Conflict with other mods
+- Missing dependency
 
-Mod Lints are a set of tools designed to help find potential problems in the mods of the current
-profile. These problems can include conflicting files, mods containing unmodified game assets, etc.
-Mod Lints can be especially helpful when developing, packaging and cooking mods locally.
+## Can mint tell me if a mod will work when a game update or season drops?
 
-## Can Mint be displayed in other languages?
-
-Right now, unfortunately we don't have a good way to do localization. If we could, Mint could
-be translated into Simplified Chinese as well as potentially other community-contributed
-localizations.
+There is no way for mint to determine this in general.
 
 ## Is there an active mod limit?
 
@@ -51,10 +50,6 @@ backup of your normal saves (even without Mint, this is a good idea).
 This console window is used for logging and debugging purposes, to help us diagnose errors that you
 run into while using Mint.
 
-## Where do I add mods?
-
-See the Adding Mods section under Getting Started.
-
 ## Why does Mint add `[MODDED]` tag to my lobby name?
 
 We do not want clients to unknowingly join lobbies that have gameplay affecting mods. If your
@@ -65,5 +60,17 @@ inform potential players who might want to join your lobby.
 
 You need to click Install Mods after making changes to the current profile for changes to take
 effect.
+
+## What are Mod Lints?
+
+Mod Lints are a set of tools designed to help find potential problems in the mods of the current
+profile. These problems can include conflicting files, mods containing unmodified game assets, etc.
+Mod Lints can be especially helpful when developing, packaging and cooking mods locally.
+
+## Can Mint be displayed in other languages?
+
+Right now, unfortunately we don't have a good way to do localization. If we could, Mint could
+be translated into Simplified Chinese as well as potentially other community-contributed
+localizations.
 
 [common-errors]: https://github.com/trumank/mint/wiki/Common-Errors-and-Troubleshooting
