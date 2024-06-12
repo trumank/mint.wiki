@@ -61,6 +61,14 @@ inform potential players who might want to join your lobby.
 You need to click Install Mods after making changes to the current profile for changes to take
 effect.
 
+## How do updates work on MINT?
+
+Manually. When you add a mod.io mod to the mods list, mint queries mod.io and caches the available versions locally (i.e. a snapshot). If you don't press update cache, then the snapshot will not change for existing mods. When you add a mod to your profiles or press update cache, mint will go through all affected mods and fetch info on newer versions for mod.io mods, which updates the snapshot for relevant mods.
+
+## Do I have to press the update cache everytime I start mint?
+
+Only if you want to check for newer potential versions of your mod aggressively. But otherwise, the local cache maintains the list of available versions for each mod that was returned last time the cache was updated.
+
 ## What are Mod Lints?
 
 Mod Lints are a set of tools designed to help find potential problems in the mods of the current
