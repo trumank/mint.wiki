@@ -23,6 +23,11 @@ Unlike the official mod integration, Mint does not impose mod limits.
 Mint disables the official mod integration system when you click Install Mods. To restore the
 official mod integration system, you will need to click Uninstall Mods.
 
+If the hook is not installed properly (such as being removed by some antivirus) this can also
+show up. You may need to add an exception for the hook (or even the game folder), but if that
+is a good idea or not is left up to you. We will not and can not recommend this, you'll have
+to make a decision yourself.
+
 ## Will mod XXX work for clients?
 
 This depends on the particular mod. For `RequiredByAll` mods, it is strongly recommended that every
