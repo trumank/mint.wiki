@@ -1,5 +1,3 @@
-# Frequently Asked Questions (FAQs)
-
 ## Why does mod XXX not work?
 
 See Mod Compatibility Issues under [Common Errors and Troubleshooting][common-errors].
