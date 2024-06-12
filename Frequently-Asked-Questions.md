@@ -10,8 +10,9 @@ Mod Lints can be especially helpful when developing, packaging and cooking mods 
 
 ## Can Mint be displayed in other languages?
 
-Right now, unfortunately we don't have a good way to do localization. If we could, Mint would likely
-come with Simplified Chinese as well as potentially other community-contributed localizations.
+Right now, unfortunately we don't have a good way to do localization. If we could, Mint could
+be translated into Simplified Chinese as well as potentially other community-contributed
+localizations.
 
 ## Is there an active mod limit?
 
