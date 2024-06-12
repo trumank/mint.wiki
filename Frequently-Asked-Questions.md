@@ -52,9 +52,9 @@ run into while using Mint.
 
 ## Why does Mint add `[MODDED]` tag to my lobby name?
 
-We do not want clients to unknowingly join lobbies that have gameplay affecting mods. If your
-profile contain any non-verified mods, your lobby name will have `[MODDED]` prepended to it to
-inform potential players who might want to join your lobby.
+We do not want clients to unknowingly join lobbies that have gameplay affecting mods. As of now,
+the `[MODDED]` tag is prepended to the lobby name unconditionally, but there is work being done
+to make it only happen if there are non-verified mods loaded.
 
 ## Why is mod XXX still active after I disable it?
 
