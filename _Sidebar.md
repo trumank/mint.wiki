@@ -1,11 +1,13 @@
 # Mint User Guide
 
+- [Home][home]
 - [Getting started][getting-started]
 - [GUI synopsis][gui]
 - [Mod lints][lints]
 - [Common errors and troubleshooting][common-errors]
 - [Frequently asked questions (FAQs)][faq]
 
+[home]: https://github.com/trumank/mint/wiki
 [getting-started]: https://github.com/trumank/mint/wiki/Getting-Started
 [gui]: https://github.com/trumank/mint/wiki/GUI-Synopsis
 [lints]: https://github.com/trumank/mint/wiki/Mod-Lints
