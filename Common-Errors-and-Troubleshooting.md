@@ -1,3 +1,18 @@
+## Config failed to deserialize or you want to fully wipe mint install
+
+If mint fails to launch the GUI and says the config cannot be deserialized, you may have to backup your config files and do a wipe of mint's config and data directory.
+
+- v0.2.10 or before:
+    - `%AppData%\Roaming\drg-mod-integration\config`
+    - `%AppData%\Local\drg-mod-integration\cache`
+    - `%AppData%\Roaming\drg-mod-integration\data`
+- Mint newer than v0.2.10:
+    - `%AppData%\Roaming\mint\config`
+    - `%AppData%\Local\mint\cache`
+    - `%AppData%\Roaming\mint\data`
+- `<drg_install_directory>\FSD\Binaries\Win64\x3daudio1_7.dll` is the hook that you'll need to remove *if* you can't click Uninstall Mods for 
+whatever reason
+
 ## Mod Compatibility Issues
 
 Some mods may work under official mod integration but not in mint. This can be because:
