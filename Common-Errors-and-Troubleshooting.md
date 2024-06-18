@@ -25,7 +25,7 @@ which got renamed, deleted or hidden. The workaround is to:
     - Or `C:\Users\<username>\AppData\Local\drg-mod-integration\cache` (as the legacy cache directory).
 - Press Install Mods again.
 
-Before this cache update bug this fixed, <https://github.com/jieyouxu/modio-modcheck> is a temporary
+Before this cache update bug is fixed, <https://github.com/jieyouxu/modio-modcheck> is a temporary
 utility to check your mods list (you can copy/paste mod URLs into it) for any renamed, hidden or
 removed mod.io mods.
 
