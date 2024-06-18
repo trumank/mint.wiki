@@ -18,12 +18,16 @@ ERROR mint::gui::message: modio::Error {
 
 when trying to update your cache. One of your mod.io mods may be renamed or deleted by its author.
 This is currently a bug in Mint that the cache update might get stuck on 403/404 if there is a mod
-which got renamed or deleted. The workaround is to:
+which got renamed, deleted or hidden. The workaround is to:
 
 - Remove the renamed/deleted mod.io mod.
 - Remove the cache directory: delete `C:\Users\<username>\AppData\Local\mint\cache`.
     - Or `C:\Users\<username>\AppData\Local\drg-mod-integration\cache` (as the legacy cache directory).
 - Press Install Mods again.
+
+Before this cache update bug this fixed, <https://github.com/jieyouxu/modio-modcheck> is a temporary
+utility to check your mods list (you can copy/paste mod URLs into it) for any renamed, hidden or
+removed mod.io mods.
 
 ## Config failed to deserialize or you want to fully wipe mint install
 
