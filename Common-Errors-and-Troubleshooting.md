@@ -1,3 +1,30 @@
+## Failure While Updating Cache (403, 404)
+
+You may see the following message
+
+```
+ERROR mint::gui::message: modio::Error {
+    kind: Status(
+        403,
+    ),
+    source: Error {
+        code: 403,
+        error_ref: 15024,
+        message: "The mod ID you have included in your request could not be found.",
+        errors: None,
+    },
+}
+```
+
+when trying to update your cache. One of your mod.io mods may be renamed or deleted by its author.
+This is currently a bug in Mint that the cache update might get stuck on 403/404 if there is a mod
+which got renamed or deleted. The workaround is to:
+
+- Remove the renamed/deleted mod.io mod.
+- Remove the cache directory: delete `C:\Users\<username>\AppData\Local\mint\cache`.
+    - Or `C:\Users\<username>\AppData\Local\drg-mod-integration\cache` (as the legacy cache directory).
+- Press Install Mods again.
+
 ## Config failed to deserialize or you want to fully wipe mint install
 
 If mint fails to launch the GUI and says the config cannot be deserialized, you may have to backup your config files and do a wipe of mint's config and data directory.
@@ -25,32 +52,6 @@ Some mods may work under official mod integration but not in mint. This can be b
 
 Mint also does not and cannot check mod compatibility with game updates. Mods that worked
 fine in previous versions of the game can crash in newer game versions.
-
-## Failure While Updating Cache (403, 404)
-
-You may see the following message
-
-```
-ERROR mint::gui::message: modio::Error {
-    kind: Status(
-        403,
-    ),
-    source: Error {
-        code: 403,
-        error_ref: 15024,
-        message: "The mod ID you have included in your request could not be found.",
-        errors: None,
-    },
-}
-```
-
-when trying to update your cache. One of your mod.io mods may be renamed or deleted by its author.
-This is currently a bug in Mint that the cache update might get stuck on 403/404 if there is a mod
-which got renamed or deleted. The workaround is to:
-
-- Remove the renamed/deleted mod.io mod.
-- Remove the cache directory: delete `C:\Users\<username>\AppData\Local\mint\cache`.
-- Press Install Mods again.
 
 ## Install mods failed with "An existing connection was forcibly closed by the remote host" (OS error 10054)
 
