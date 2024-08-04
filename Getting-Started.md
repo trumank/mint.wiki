@@ -65,6 +65,10 @@ absolute path to the local mod (e.g. `C:\Downloads\RandomMod.pak`).
 For local mods, you can also add them to the current profile by dragging-and-dropping the file from
 File Explorer on to the Mint window.
 
+## Making changes to the active profile
+
+If you make any changes to the active profile, you will need to click "Install mods" again so mint can install the hook dll and regenerate the mod bundle. Without clicking "Install mods" again, no changes will be reflected to your currently active mods within the installed mod bundle.
+
 ## Migrating from mod.io
 
 You can make the migration from the official mod integration by:
